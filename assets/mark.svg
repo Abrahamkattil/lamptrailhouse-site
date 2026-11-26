@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e9ac3c" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#e9ac3c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#26301f"/>
+  <circle cx="32" cy="30" r="24" fill="url(#glow)"/>
+
+  <!-- street lamp head, centred -->
+  <g transform="translate(32 32) scale(1.08) translate(-32 -23.8)">
+  <g fill="#f1f3ee">
+    <circle cx="32" cy="8.2" r="2.6"/>
+    <path d="M21 17 Q 32 7.6 43 17 Z"/>
+    <rect x="18.5" y="16" width="27" height="3.4" rx="1.7"/>
+    <path d="M21.5 19.2 L 42.5 19.2 L 38.8 35 L 25.2 35 Z"/>
+    <rect x="24" y="34.4" width="16" height="3" rx="1.5"/>
+    <path d="M28 37.2 L 36 37.2 L 34.6 40 L 29.4 40 Z"/>
+  </g>
+
+  <!-- lit glass, split by the middle bar -->
+  <path d="M24 21.4 L 30.6 21.4 L 30.6 32.8 L 27 32.8 Z" fill="#e9ac3c"/>
+  <path d="M33.4 21.4 L 40 21.4 L 37 32.8 L 33.4 32.8 Z" fill="#e9ac3c"/>
+  </g>
+</svg>
